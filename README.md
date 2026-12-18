@@ -2,12 +2,17 @@
 ¿Eres biólogo y estas interesado en estudiar las respuestas biológicas de los organismos a nivel molecular?
 Bienvenido a tus primeros pasos en bioinformática: Un flujo rápido para un análisis de RNA_Seq.
 
+RNA=ARN
+DNA=ADN
+
 ¿Por qué RNA-seq?
 
 El RNA, a diferencia del DNA, se encuentra constantemente transcribiendo en la célula, cada vez que un organismo necesita generar 
 proteínas o moléculas para algún proceso vital: El RNA se produce en las células debido a una necesidad. 
 
-Para recordar: El RNA es una secuencia que se forma a partir de la secuencia de un gen en el DNA. Es el gen de DNA transcrito a una secuencia de RNA. Esa secuencia de RNA puede viajar, salir del núcleo y dar las instrucciones para formar proteínas. El DNA podríamos decir que es más estático, no saldría del núcleo así como así, y el RNA sería su forma de expresarse. 
+Para recordar: 
+El RNA es una secuencia que se forma a partir de la secuencia de un gen del DNA. Este proceso tiene por nombre: TRANSCRIPCIÓN.
+Es el gen de DNA transcrito a una secuencia de RNA. Esa secuencia de RNA puede viajar, salir del núcleo y dar las instrucciones para formar proteínas. El DNA podríamos decir que es más estático, no saldría del núcleo así como así, y el RNA sería su forma de expresarse. 
 
 Cada vez que un organismo o la célula necesita algo (para lo que sea), el RNA genera las copias de los genes necesarios a partir de la info que toma del DNA. Si queremos observar qué genes se están copiando en un momento dado para estudiar como responden los organismos a este nivel...
 tenemos entonces que estudiar el Transcriptoma: el conjunto de secuencias de RNA que se están transcribiendo.

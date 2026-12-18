@@ -23,8 +23,7 @@ activos en un momento en particular al rastrear qué genes se estarían "copiand
 Por ejemplo: Se esperaría que un pez enfermo tuviera una sobre expresión o aumento considerado de transcritos de genes relacionados a respuesta inmune, daño, enfermedad. Por lo que yo esperaría encontrar en su transcriptoma múltiples copias de esos genes relacionados. 
 
 Por eso es interesante estudiar el transcriptoma. Es una foto de una respuesta inmediata. 
-Los estudios en genoma, son a más largo plazo, puesto que se enfocan en el DNA. Y esos cambios en el DNA son a más largo plazo y 
-pueden heredarse. Eso ya es otra larga e interesante historia ;)
+Los estudios en genoma, son de más largo plazo,y se enfocan en el DNA, donde los cambios si pueden heredarse. Eso ya es otra larga e interesante historia ;)
 
 Ahora que estas aquí, puedes:
 

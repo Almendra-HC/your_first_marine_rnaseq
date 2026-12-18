@@ -1,3 +1,4 @@
-# Your_first_marine_rnaseq 
-Tus primeros pasos en bioinformática marina ! 
-From marine organism with reference genome, single-end transcriptome, to differential expression with your own data in codespace. 
+# Your_first_rnaseq 
+Tus primeros pasos en bioinformática !
+Elige tus datos de acuerdo a los requisitos pre-establecidos por el curso y simulemos una investigación de RNA-seq
+en Codes Space ;) 

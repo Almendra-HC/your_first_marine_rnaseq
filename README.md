@@ -1,5 +1,5 @@
 # Your_first_rnaseq 
-¿Eres biólogo y estas interesado en estudiar las respuesta biológicas de los organismos a nivel molecular?
+¿Eres biólogo y estas interesado en estudiar las respuestas biológicas de los organismos a nivel molecular?
 Bienvenido a tus primeros pasos en bioinformática: Un flujo rápido para un análisis de RNA_Seq.
 
 ¿Por qué RNA-seq?
